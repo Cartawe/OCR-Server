@@ -1,0 +1,14 @@
+[
+  {
+    "model-name": "Deepseek-OCR-2-q8",
+    "path_config": "/home/ocr/Desktop/Build-API-OcrServer/models/DeepSeek/configuration.json"
+  },
+  {
+    "model-name": "PaddleOCR-VL-1.6-f16",
+    "path_config": "/home/ocr/Desktop/Build-API-OcrServer/models/PaddleOCR-VL-1.6-f16/configuration.json"
+  },
+  {
+    "model-name": "Qwen3VL-2B-Instruct-F16",
+    "path_config": "/home/ocr/Desktop/Build-API-OcrServer/models/Qwen3VL-2B/configuration.json"
+  }
+]
